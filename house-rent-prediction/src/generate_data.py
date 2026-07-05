@@ -65,7 +65,7 @@ for _ in range(N):
     })
 
 df = pd.DataFrame(rows)
-df.to_csv("/home/claude/house-rent-prediction/data/house_rent_data.csv", index=False)
+df.to_csv("data/house_rent_data.csv", index=False)
 print(df.head())
 print(f"\nDataset shape: {df.shape}")
 print(f"Rent range: {df['Rent'].min()} - {df['Rent'].max()}")
